@@ -90,13 +90,17 @@ Menyediakan pengelolaan profil pengguna dan fitur administrasi, termasuk pengatu
 
 ### 1. Halaman Login
 
-![Halaman Login](screenshots/login.png)
+![Halaman Login] 
+<img width="686" height="397" alt="image" src="https://github.com/user-attachments/assets/0585ac39-be13-4eef-b3fd-c4f6a9db4736" />
+
 
 Gambar 1.1 Tampilan halaman login MORPHIA sebagai pintu masuk pengguna sebelum mengakses aplikasi.
 
 ### 2. Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard]
+<img width="816" height="461" alt="image" src="https://github.com/user-attachments/assets/227a9bbb-6d52-47bf-a393-9fcf6e7e64b7" />
+
 
 Gambar 1.2 Tampilan Dashboard MORPHIA yang menyajikan ringkasan proyek, tugas, aktivitas, dan informasi perkembangan pekerjaan.
 
