@@ -90,7 +90,6 @@ Menyediakan pengelolaan profil pengguna dan fitur administrasi, termasuk pengatu
 
 ### 1. Halaman Login
 
-![Halaman Login] 
 <img width="686" height="397" alt="image" src="https://github.com/user-attachments/assets/0585ac39-be13-4eef-b3fd-c4f6a9db4736" />
 
 
@@ -98,7 +97,6 @@ Gambar 1.1 Tampilan halaman login MORPHIA sebagai pintu masuk pengguna sebelum m
 
 ### 2. Dashboard
 
-![Dashboard]
 <img width="816" height="461" alt="image" src="https://github.com/user-attachments/assets/227a9bbb-6d52-47bf-a393-9fcf6e7e64b7" />
 
 
@@ -106,31 +104,36 @@ Gambar 1.2 Tampilan Dashboard MORPHIA yang menyajikan ringkasan proyek, tugas, a
 
 ### 3. Halaman Projects
 
-![Projects](screenshots/projects.png)
+<img width="566" height="293" alt="image" src="https://github.com/user-attachments/assets/1479c88b-d53c-4f67-8763-de2553d4e333" />
+
 
 Gambar 1.3 Tampilan halaman Projects untuk mengelola dan melihat informasi proyek yang tersedia.
 
 ### 4. Halaman Analytics
 
-![Analytics](screenshots/analytics.png)
+<img width="1051" height="583" alt="image" src="https://github.com/user-attachments/assets/a6d2d7c4-dd65-4497-b189-406fccfac7fe" />
+
 
 Gambar 1.4 Tampilan Analytics yang digunakan untuk melihat statistik dan perkembangan proyek serta tugas.
 
 ### 5. Halaman Group Details
 
-![Group Details](screenshots/group-details.png)
+<img width="1126" height="571" alt="image" src="https://github.com/user-attachments/assets/26bb6462-60d6-4547-8836-54d9af7ce93a" />
+
 
 Gambar 1.5 Tampilan Group Details yang menampilkan informasi grup, anggota, NIM, dan peran masing-masing anggota.
 
 ### 6. Halaman Group Chat
 
-![Group Chat](screenshots/group-chat.png)
+<img width="1126" height="571" alt="image" src="https://github.com/user-attachments/assets/45eb8b93-1434-4f91-9910-73346d40e1a4" />
+
 
 Gambar 1.6 Tampilan Group Chat sebagai ruang komunikasi antaranggota grup.
 
 ### 7. Admin Control Center
 
-![Admin Control Center](screenshots/admin.png)
+<img width="1125" height="632" alt="image" src="https://github.com/user-attachments/assets/29c695f5-fc00-43d6-b7af-b8b6c226399a" />
+
 
 Gambar 1.7 Tampilan Admin Control Center untuk mengelola pengguna dan informasi administrasi sistem.
 
